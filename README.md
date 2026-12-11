@@ -1,40 +1,22 @@
-## Hi there 👋
+## Elliot Elikplim Akpalu
 
-Hello — I’m **Akpalu Elliot Elikplim**.
+I work on how to train and run large neural networks across many GPUs.
 
-I am the Founder of **Zenux Plimver Technologies**, , and I served as a Project Officer for **COMPSSA** at Accra Technical University.
+I designed the **Parallel Plexus Algorithm (PPA)**: one model whose size grows with the number of GPUs, while each GPU does about 1/N of the work for every token. I'm now studying latent reasoning, where a model thinks in its own internal states instead of in words.
 
-**My mission:** Build reliable, simple-to-use cloud tools that empower developers and teams to deploy and manage applications across Africa and beyond.
+Founder of ANITE Research, and founder and CTO of Zenux Plimver Technologies.
 
----
+### Papers
 
-### What I Do
-- **Founder:** 
-- **Former Project Officer: ** COMPSSA, Accra Technical University — coordinating student projects, technical programs, and community initiatives  
-- **Builder:** Platform engineering, deployments, DevOps automation, and platform APIs
+- Parallel Plexus Algorithm: Training a Growing Model Whose Per-GPU Work per Token Falls as One N-th. [doi:10.5281/zenodo.25074769](https://doi.org/10.5281/zenodo.25074769)
+- Inference with the Colored Form of the Parallel Plexus Algorithm. [doi:10.5281/zenodo.25074798](https://doi.org/10.5281/zenodo.25074798)
+- Exact Conversion of Pretrained Models into the Parallel Plexus Algorithm. [doi:10.5281/zenodo.25074808](https://doi.org/10.5281/zenodo.25074808)
 
----
+### Code
 
-### Highlighted Projects
-- **PlimverCloud** — platform tooling and admin UI for managed WordPress and app deployments. Explore repositories in this account for platform code and deployment scripts.
+- [ppa](https://github.com/Elliot-Elikplim/ppa): PPA training code, tests and the measurement records behind the paper.
+- [standards-mcp](https://github.com/Elliot-Elikplim/standards-mcp): security, design, experience and engineering standards, served to AI coding tools over MCP.
 
----
+### Elsewhere
 
-### Tech & Focus Areas
-- **Cloud / DevOps:** Managed hosting, server automation, backups, monitoring  
-- **Web Development:** Next.js, TypeScript, Node.js, server-side APIs  
-- **Infrastructure:** SSH automation, WP-CLI integrations, HestiaCP, Docker  
-- **Datastores & Auth:** Supabase, PostgreSQL
-
----
-
-### Contact & Connect
-- **Website:** 
-- **GitHub:** [`https://github.com/Elliot-Elikplim`](https://github.com/Elliot-Elikplim)  
-- **Work inquiries:** Open an issue on this repo or link to the project/repo you’d like to discuss; I’ll follow up.
-
----
-
-*This `README.md` appears on my GitHub profile. Edit it to update my message, links, or contact details.*
-
-— Elliot
+[ORCID](https://orcid.org/0009-0000-1855-9740) · [LinkedIn](https://www.linkedin.com/in/elliot-elikplim-akpalu/)
